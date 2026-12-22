@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** pi is no longer maintained — development has moved to [qi](https://github.com/bramburn/qi).
+
 <p align="center">
   <a href="https://pi.dev">
     <img alt="pi logo" src="https://pi.dev/logo-auto.svg" width="128">
